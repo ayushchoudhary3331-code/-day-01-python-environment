@@ -1,0 +1,185 @@
+{
+  "nbformat": 4,
+  "nbformat_minor": 0,
+  "metadata": {
+    "colab": {
+      "provenance": [],
+      "authorship_tag": "ABX9TyNBJsgQgE/dOBUyx/6PVi5K",
+      "include_colab_link": true
+    },
+    "kernelspec": {
+      "name": "python3",
+      "display_name": "Python 3"
+    },
+    "language_info": {
+      "name": "python"
+    }
+  },
+  "cells": [
+    {
+      "cell_type": "markdown",
+      "metadata": {
+        "id": "view-in-github",
+        "colab_type": "text"
+      },
+      "source": [
+        "<a href=\"https://colab.research.google.com/github/ayushchoudhary3331-code/-day-01-python-environment/blob/main/day1_practice.ipynb.\" target=\"_parent\"><img src=\"https://colab.research.google.com/assets/colab-badge.svg\" alt=\"Open In Colab\"/></a>"
+      ]
+    },
+    {
+      "cell_type": "code",
+      "execution_count": 1,
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "RgMR1AI9yGtC",
+        "outputId": "7f1c4272-062c-420c-bacb-ec9345a86f84"
+      },
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "Hello, Python!\n",
+            "My Day 1 Data Engineering Journey\n"
+          ]
+        }
+      ],
+      "source": [
+        "print(\"Hello, Python!\")\n",
+        "print(\"My Day 1 Data Engineering Journey\""
+      ]
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "import sys\n",
+        "\n",
+        "print(\"Python Version:\", sys.version)\n",
+        "print(\"Environment is working!\")"
+      ],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "collapsed": true,
+        "id": "W15XT0lyyfCM",
+        "outputId": "a0092b61-25dc-4a9e-cd6d-10145abbc4f0"
+      },
+      "execution_count": 2,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "Python Version: 3.13.18 (main, Oct 26 2026, 15:28:15) [GCC 13.3.0]\n",
+            "Environment is working!\n"
+          ]
+        }
+      ]
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "import numpy as np\n",
+        "import pandas as pd\n",
+        "\n",
+        "print(\"NumPy version:\", np.__version__)\n",
+        "print(\"Pandas version:\", pd.__version__)\n",
+        "\n",
+        "print(\"Libraries imported successfully!\")"
+      ],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "4EM0qfxEyx4X",
+        "outputId": "8daba9d7-640d-4a4e-dee9-6452f5ff0c9e"
+      },
+      "execution_count": 3,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "NumPy version: 2.4.6\n",
+            "Pandas version: 2.2.3\n",
+            "Libraries imported successfully!\n"
+          ]
+        }
+      ]
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "import pandas as pd\n",
+        "\n",
+        "data = {\n",
+        "    \"Name\": [\"Ayush\", \"Rahul\", \"Aman\", \"Rohit\"],\n",
+        "    \"Age\": [18, 19, 20, 18],\n",
+        "    \"Marks\": [85, 90, 78, 88]\n",
+        "}\n",
+        "\n",
+        "df = pd.DataFrame(data)\n",
+        "\n",
+        "print(df)"
+      ],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "rsls_PbFy3Qr",
+        "outputId": "5a6b820a-b799-4a3a-86e1-94a9a0d68c0c"
+      },
+      "execution_count": 4,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "    Name  Age  Marks\n",
+            "0  Ayush   18     85\n",
+            "1  Rahul   19     90\n",
+            "2   Aman   20     78\n",
+            "3  Rohit   18     88\n"
+          ]
+        }
+      ]
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "print(\"Average Marks:\", df[\"Marks\"].mean())\n",
+        "\n",
+        "print(\"Highest Marks:\", df[\"Marks\"].max())\n",
+        "\n",
+        "print(\"Student with highest marks:\")\n",
+        "print(df.loc[df[\"Marks\"].idxmax()])"
+      ],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "t3unUXs3y8HF",
+        "outputId": "1be514cb-05ed-42b4-d741-26f716b11039"
+      },
+      "execution_count": 5,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "Average Marks: 85.25\n",
+            "Highest Marks: 90\n",
+            "Student with highest marks:\n",
+            "Name     Rahul\n",
+            "Age         19\n",
+            "Marks       90\n",
+            "Name: 1, dtype: object\n"
+          ]
+        }
+      ]
+    }
+  ]
+}
